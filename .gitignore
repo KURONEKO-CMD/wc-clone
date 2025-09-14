@@ -1,0 +1,15 @@
+# Ignore the Cargo build directory
+/target/
+
+# Ignore Cargo.lock for libraries (keep it for binaries if you want reproducible builds)
+Cargo.lock
+
+# Ignore backup/temporary files
+*.swp
+*.swo
+*.log
+
+# Ignore OS-specific junk
+.DS_Store
+Thumbs.db
+
